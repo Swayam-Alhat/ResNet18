@@ -38,5 +38,7 @@ Trained for 100 epochs (final-epoch results).
 - `requirements.txt`: Python dependencies with pinned versions.
 - `.gitignore`: Files and folders ignored by Git.
 
+---
+
 > [!NOTE]
 > Python version: 3.14.2
