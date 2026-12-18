@@ -6,19 +6,8 @@ A ResNet18 model built from scratch in PyTorch, trained on CIFAR-10, and deploye
 
 **Training notebook:** [Open in Colab](https://colab.research.google.com/drive/1ueKOTKMQuu2K2d7TKTGRBrNWgWyXR-XD?usp=sharing)
 
-<!-- ![Aeroplane-demo](./assets/demo-aeroplane.gif)
-![Automobile-demo](./assets/demo-automobile.gif) -->
-
-<table>
-  <tr>
-    <td align="center"><img src="./assets/demo-automobile.gif" width="400" alt="Car classification demo"></td>
-    <td align="center"><img src="./assets/demo-aeroplane.gif" width="400" alt="Aeroplane classification demo"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Car</sub></td>
-    <td align="center"><sub>Aeroplane</sub></td>
-  </tr>
-</table>
+![Aeroplane-demo](./assets/demo-aeroplane.gif)
+![Automobile-demo](./assets/demo-automobile.gif)
 
 ## Objectives
 
