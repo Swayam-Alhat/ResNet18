@@ -2,8 +2,12 @@
 
 A ResNet18 model built from scratch in PyTorch, trained on CIFAR-10, and deployed as a web app using FastAPI.
 
-**Live demo:** https://resnet18-jl9e.onrender.com/  
+**Live demo:** https://resnet18-jl9e.onrender.com/
+
 **Training notebook:** [Open in Colab](https://colab.research.google.com/drive/1ueKOTKMQuu2K2d7TKTGRBrNWgWyXR-XD?usp=sharing)
+
+![Aeroplane-demo](./assets/demo-aeroplane.gif)
+![Automobile-demo](./assets/demo-automobile.gif)
 
 ## Objectives
 
