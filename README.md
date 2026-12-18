@@ -6,6 +6,8 @@ A ResNet18 model built from scratch in PyTorch, trained on CIFAR-10, and deploye
 
 **Training notebook:** [Open in Colab](https://colab.research.google.com/drive/1ueKOTKMQuu2K2d7TKTGRBrNWgWyXR-XD?usp=sharing)
 
+Demo:
+
 ![Aeroplane-demo](./assets/demo-aeroplane.gif)
 
 ## Objectives
@@ -30,6 +32,7 @@ Trained for 100 epochs (final-epoch results).
 
 ## Repository Structure
 
+- `assets/`: Demo GIF file
 - `intuition/`: Markdown notes on what I learned during development and deployment.
 - `model/`: ResNet18 architecture (`.py`), inference code (`.py`), and trained weights (`.pth`).
 - `metrics/`: Training and testing curves.
