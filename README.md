@@ -1,31 +1,39 @@
-# ResNet18
+# ResNet18 from Scratch: CIFAR-10 Classifier
 
-I built ResNet18 model from scratch using pytorch and trained on cifar10 dataset. I deployed this model using FastAPI.
+A ResNet18 model built from scratch in PyTorch, trained on CIFAR-10, and deployed as a web app using FastAPI.
 
-live link: https://resnet18-jl9e.onrender.com/
+**Live demo:** https://resnet18-jl9e.onrender.com/  
+**Training notebook:** [Open in Colab](https://colab.research.google.com/drive/1ueKOTKMQuu2K2d7TKTGRBrNWgWyXR-XD?usp=sharing)
 
-Model was built, trained, and tested in this Colab notebook:
-[Open in Colab](https://colab.research.google.com/drive/1ueKOTKMQuu2K2d7TKTGRBrNWgWyXR-XD?usp=sharing)
+## Objectives
 
-Objectives of this project:
+- Understand how CNNs work under the hood and how they learn features and patterns.
+- Learn how to train a model end to end.
+- Understand how residual connections make it possible to train deep networks without the degradation problem or vanishing/exploding gradients.
+- Learn how trained models are served to users in production.
 
-- To understand how CNNs works under the hood & how they learn features and patterns
-- To understand how to train models
-- To understand how Residual connections in architecture (CNN) helps to build and train deep neural nets without having degradation problem & vanishing/exploding gradient problem
-- How trained models are served to users in production
+## Results
 
-structure of repo:
+**Final test accuracy: 95.03%** on CIFAR-10 after 100 epochs.
 
-- `intuition`: This folder contains md files of notes and learning during development and deployment
-- `model`: This folder contains files related to ResNet18 model. It has two python files of architecture & inference. And also contains trained parameters file i.e .pth file
-- `.gitignore`: contains file or folder names that needs to be ignore by git
-- `index.html`: HTML file of frontend
-- `main.py`: FastAPI app file that contains python to process requests and return label
-- `requirements.txt`: list of packages with versions
+![Training & testing metrics](./metrics/curves.png)
 
-> [!Note]  
+| Split | Accuracy | Loss   |
+| ----- | -------- | ------ |
+| Train | 99.94%   | 0.0033 |
+| Test  | 95.03%   | 0.1848 |
+
+Trained for 100 epochs (final-epoch results).
+
+## Repository Structure
+
+- `intuition/`: Markdown notes on what I learned during development and deployment.
+- `model/`: ResNet18 architecture (`.py`), inference code (`.py`), and trained weights (`.pth`).
+- `metrics/`: Training and testing curves.
+- `index.html`: Frontend.
+- `main.py`: FastAPI app that handles requests and returns the predicted label.
+- `requirements.txt`: Python dependencies with pinned versions.
+- `.gitignore`: Files and folders ignored by Git.
+
+> [!NOTE]
 > Python version: 3.14.2
-
-## ResNet18 metrics
-
-![Training & Testing metrics](./metrics/curves.png)
