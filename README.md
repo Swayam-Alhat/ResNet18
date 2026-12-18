@@ -30,6 +30,17 @@ Demo:
 
 Trained for 100 epochs (final-epoch results).
 
+## Model and training details
+
+Total number of parameters: 11173962
+...
+
+## Run locally
+
+## Tech stack
+
+## Limitations
+
 ## Repository Structure
 
 - `assets/`: Demo GIF file
