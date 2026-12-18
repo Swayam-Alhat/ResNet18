@@ -11,7 +11,7 @@ A ResNet18 model built from scratch in PyTorch, trained on CIFAR-10, and deploye
 
 <table>
   <tr>
-    <td align="center"><img src="./assets/demo-car.gif" width="400" alt="Car classification demo"></td>
+    <td align="center"><img src="./assets/demo-Automobile.gif" width="400" alt="Car classification demo"></td>
     <td align="center"><img src="./assets/demo-aeroplane.gif" width="400" alt="Aeroplane classification demo"></td>
   </tr>
   <tr>
